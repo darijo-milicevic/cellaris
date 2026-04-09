@@ -1,0 +1,7 @@
+numpy
+scipy
+ollama
+fastapi
+uvicorn[standard]
+pytest
+httpx
